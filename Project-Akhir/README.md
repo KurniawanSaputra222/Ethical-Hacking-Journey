@@ -36,14 +36,23 @@ Project-Akhir.pdf
 
 Technical Focus:
 Penetration Testing
+
 Web Application Security
+
 Insecure Deserialization
+
 Remote Code Execution (RCE)
+
 Encrypted Communication
+
 Network Pivoting
+
 PostgreSQL Security
+
 Privilege Escalation
+
 Linux Security Hardening
+
 Root Cause Analysis (RCA)
 
 Program: Studi Independen CyberSecurity Ethical Hacker – Vinix Seven (Infinite Learning).
