@@ -9,23 +9,23 @@ Kelvin Febrianto
 Kurniawan Saputra
 
 📋 Ringkasan Project & Pembahasan
-Reconnaissance & Information Gathering: Melakukan identifikasi permukaan serangan aplikasi web melalui analisis HTTP Response Header, endpoint, robots.txt, source code HTML, serta mekanisme cookie dan autentikasi.
+- Reconnaissance & Information Gathering: Melakukan identifikasi permukaan serangan aplikasi web melalui analisis HTTP Response Header, endpoint, robots.txt, source code HTML, serta mekanisme cookie dan autentikasi.
 
-Initial Access & Insecure Deserialization: Menganalisis kelemahan pemrosesan cookie berbasis Python Pickle Serialization yang berpotensi memungkinkan manipulasi data dan eksekusi kode pada sisi server.
+- Initial Access & Insecure Deserialization: Menganalisis kelemahan pemrosesan cookie berbasis Python Pickle Serialization yang berpotensi memungkinkan manipulasi data dan eksekusi kode pada sisi server.
 
-Remote Code Execution (RCE): Melakukan pengujian dan validasi dampak kerentanan melalui eksekusi perintah pada sistem target.
+- Remote Code Execution (RCE): Melakukan pengujian dan validasi dampak kerentanan melalui eksekusi perintah pada sistem target.
 
-Encrypted Communication & Persistence: Mempelajari komunikasi terenkripsi menggunakan OpenSSL dan Socat serta melakukan pemeriksaan mekanisme Cron Job dan konfigurasi startup Linux.
+- Encrypted Communication & Persistence: Mempelajari komunikasi terenkripsi menggunakan OpenSSL dan Socat serta melakukan pemeriksaan mekanisme Cron Job dan konfigurasi startup Linux.
 
-Internal Network Exploration & Pivoting: Melakukan eksplorasi konfigurasi jaringan internal dan pengujian konektivitas menuju layanan database PostgreSQL.
+- Internal Network Exploration & Pivoting: Melakukan eksplorasi konfigurasi jaringan internal dan pengujian konektivitas menuju layanan database PostgreSQL.
 
-Database Security Assessment: Menganalisis mekanisme pemrosesan data aplikasi dan melakukan pengujian akses terhadap database internal freight_clearance_ledger.
+- Database Security Assessment: Menganalisis mekanisme pemrosesan data aplikasi dan melakukan pengujian akses terhadap database internal freight_clearance_ledger.
 
-Privilege Escalation: Menganalisis potensi kelemahan utilitas backup internal dengan mekanisme SUID dan teknik PATH Hijacking.
+- Privilege Escalation: Menganalisis potensi kelemahan utilitas backup internal dengan mekanisme SUID dan teknik PATH Hijacking.
 
-Root Cause Analysis (RCA): Mengidentifikasi akar permasalahan keamanan yang berkaitan dengan Insecure Deserialization dan konfigurasi hak akses sistem.
+- Root Cause Analysis (RCA): Mengidentifikasi akar permasalahan keamanan yang berkaitan dengan Insecure Deserialization dan konfigurasi hak akses sistem.
 
-Security Hardening & Remediation: Menyusun rekomendasi perbaikan untuk meningkatkan keamanan aplikasi, mekanisme autentikasi, pemrosesan data, serta konfigurasi sistem Linux.
+- Security Hardening & Remediation: Menyusun rekomendasi perbaikan untuk meningkatkan keamanan aplikasi, mekanisme autentikasi, pemrosesan data, serta konfigurasi sistem Linux.
 
 Final Security Assessment: Mendokumentasikan hasil pengujian, temuan kerentanan, bukti teknis, dan rekomendasi peningkatan keamanan sistem.
 
@@ -35,25 +35,26 @@ Laporan lengkap project akhir tersedia pada dokumen:
 Project-Akhir.pdf
 
 Technical Focus:
-Penetration Testing
 
-Web Application Security
+- Penetration Testing
 
-Insecure Deserialization
+- Web Application Security
 
-Remote Code Execution (RCE)
+- Insecure Deserialization
 
-Encrypted Communication
+- Remote Code Execution (RCE)
 
-Network Pivoting
+- Encrypted Communication
 
-PostgreSQL Security
+- Network Pivoting
 
-Privilege Escalation
+- PostgreSQL Security
 
-Linux Security Hardening
+- Privilege Escalation
 
-Root Cause Analysis (RCA)
+- Linux Security Hardening
+
+- Root Cause Analysis (RCA)
 
 Program: Studi Independen CyberSecurity Ethical Hacker – Vinix Seven (Infinite Learning).
 Project ini dilaksanakan dalam lingkungan pengujian yang telah diotorisasi sebagai bagian dari evaluasi pembelajaran.
